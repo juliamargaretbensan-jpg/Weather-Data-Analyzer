@@ -1,0 +1,19 @@
+﻿* Screen 1: Main Menu - Displays the program title and available options, allowing users to add, view, search, edit, delete, or analyze weather records.
+
+
+* Screen 2: Add Weather Record - Allows users to input daily weather observations, including the date, temperature, rainfall, humidity, location, and optional notes. Users can save the information to the JSON file.
+
+
+* Screen 3: View All Weather Records - Displays all previously saved weather records in an organized format, allowing users to review the collected information.
+
+
+* Screen 4: Search Weather Record - Allows users to search for specific weather records using the date or location and displays matching results.
+
+
+* Screen 5: Edit Weather Record - Allows users to select an existing weather record and update its information. The changes are saved to the JSON file.
+
+
+* Screen 6: Delete Weather Record - Allows users to select and remove an existing weather record after confirming the deletion.
+
+
+* Screen 7: Weather Data Analysis - Displays a summary of the collected weather data, including average temperature, total rainfall, hottest day, and coldest day. It also presents visual summaries of weather observations.
